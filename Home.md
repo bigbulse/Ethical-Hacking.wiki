@@ -66,3 +66,12 @@ Goals of Recon:
   * Developers
   * Others?
 
+Active Recon vs Passive Recon
+* Active Recon:
+  * Direct interaction with the target
+  * Requires permission beyond public access
+
+* Passive Recon:
+  * Making use of information on the web
+  * Target has no way of knowing about it
+
