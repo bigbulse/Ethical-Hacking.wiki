@@ -1,6 +1,7 @@
 Welcome to the Ethical Hacking wiki!
 
-## Week 1 - 9/3/2021
+# Week 1 - 9/3/2021
+## Terminology 
 Pen Testing terms:
 * Pen testing
 * PT
@@ -44,3 +45,14 @@ Phases of a Pen Test:
 * Scanning
 * Exploit
 * Post exploitation and maintaining access
+
+## Recon
+Goals of Recon:
+* Network info
+  * IP Addresses, Ranges
+  * Domain info
+* Systems
+  * Server names/IPs
+* Applications
+
+
