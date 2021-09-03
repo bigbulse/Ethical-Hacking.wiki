@@ -1,4 +1,4 @@
-                                              Welcome to the Ethical Hacking wiki! Use the sidebar for easy navigation --->
+                                Welcome to the Ethical Hacking wiki! Use the sidebar for easy navigation --->
 
 ![Picture go here](https://www.simplilearn.com/ice9/free_resources_article_thumb/Career_benefits_of_learning_ethical_hacking.jpg)
 
