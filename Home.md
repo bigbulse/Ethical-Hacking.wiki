@@ -74,4 +74,16 @@ Active Recon vs Passive Recon
 * Passive Recon:
   * Making use of information on the web
   * Target has no way of knowing about it
+  * whois
+  * Google Hacking 
+    * https://www.exploit-db.com/google-hacking-database/
+  * TheH/harvester
+    * Command line tool to query multiple search engines
+    * included in Kali
+  * Netcraft
+    * Website that provides tech reports on other websites
+  * Metagoofil
+    * Kali utility that does metadata analysis
+  * nslookup or Dig
+  * Dnsrecon (included in kali)
 
