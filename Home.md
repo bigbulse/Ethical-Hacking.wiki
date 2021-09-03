@@ -1,4 +1,6 @@
-Welcome to the Ethical Hacking wiki!
+Welcome to the Ethical Hacking wiki! Use the sidebar for easy navigation --->
+
+![Picture go here](https://www.simplilearn.com/ice9/free_resources_article_thumb/Career_benefits_of_learning_ethical_hacking.jpg)
 
 # Week 1 - 9/3/2021
 ## Terminology 
@@ -54,5 +56,11 @@ Goals of Recon:
 * Systems
   * Server names/IPs
 * Applications
-
+  * What are they running
+* Security Tools
+  * Firewall
+  * IPS
+  * Endpoint Protection
+* People
+  * Admins, Enginners
 
