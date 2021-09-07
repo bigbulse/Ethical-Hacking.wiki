@@ -3,7 +3,7 @@
 ![Picture go here](https://www.simplilearn.com/ice9/free_resources_article_thumb/Career_benefits_of_learning_ethical_hacking.jpg)
 
 # Week 1 - 9/3/2021
-
+[Terminology](https://github.com/bigbulse/Ethical-Hacking/wiki/Class-Notes#terminology)
 ## Recon
 Goals of Recon:
 * Network info
