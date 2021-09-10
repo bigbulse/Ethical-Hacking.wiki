@@ -1,3 +1,11 @@
+### NMAP Flags
+* p 
+  * Port
+* sV
+  * Service/Version detection 
+* A
+  * OS Detection, version detection, Traceroute, and Script Scanning 
+### Examples
 Scanning for a specific port
 ```bash
 sudo nmap 10.0.x.x -p x
