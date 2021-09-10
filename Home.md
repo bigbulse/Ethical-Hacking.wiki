@@ -8,3 +8,4 @@
 
 # Week 2 - 9/10/21
 * [Notes](https://github.com/bigbulse/Ethical-Hacking/wiki/Class-Notes#week-2---91021)
+* [Host Discovery](https://github.com/bigbulse/Ethical-Hacking/wiki/host-discovery)
