@@ -6,4 +6,6 @@
 * [Terminology](https://github.com/bigbulse/Ethical-Hacking/wiki/Class-Notes#terminology)
 * [Recon](https://github.com/bigbulse/Ethical-Hacking/wiki/Recon)
 
+# Week 2 - 9/10/21
+
 
