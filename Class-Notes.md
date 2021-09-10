@@ -52,3 +52,20 @@ Cyber-Attack method:
   * Slow
   * Ex: NMAP
 
+![options](https://github.com/bigbulse/Ethical-Hacking/blob/main/nmap%20options.PNG)
+
+* NMAP Default Scan
+  * NMAP Discovery
+    * an ICMP echo request
+    * a TCP SYN packet to port 443
+    * a TCP ACK packet to port 80 
+    * and ICMP timestamp request
+  * Preforms a 1000 port scan
+  * -sS Syn Scan
+    * default nmap scan option
+  * -T3 Normal Timing
+  * Standard output 
+  * Simple port mapping to a list of services
+
+
+  
