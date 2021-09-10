@@ -73,6 +73,8 @@ Cyber-Attack method:
 
 * nmap provides a lot of information, however, it's usage is more restrictive 
 
-
+## Lab Reflection
+* nmap has a lot of flags for narrowing searches
+* some of these flags overlap to reduce command line length
 
   
