@@ -37,3 +37,18 @@ Cyber-Attack method:
   * Social Engineering
   * Nessus Vulnerability Scanner
 3. Exploit - Take advantage of the vulnerabilities
+
+# Week 2 - 9/10/21
+## Terminology 
+* Ping Sweep
+  * Scanning method using ICMP to look for live hosts across an entire network
+  * Simple and *can* be effective on the first pass
+  * Noisy and obvious
+  * Blocked by many network security devices
+  * Not all windows os respond 
+* TCP/UDP Scanning 
+  * Attempt to connect to TCP/UDP to see if they respond
+  * More reliable/less noisy'
+  * Slow
+  * Ex: NMAP
+
