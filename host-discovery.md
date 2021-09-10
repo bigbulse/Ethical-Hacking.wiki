@@ -1,5 +1,5 @@
 ### Bash script
-```
+```bash
 #!/bin/bash 
 for ip in $(seq 2 50); do 
     ADDRESS="10.0.5.$ip"
