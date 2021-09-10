@@ -9,4 +9,5 @@
 # Week 2 - 9/10/21
 * [Notes](https://github.com/bigbulse/Ethical-Hacking/wiki/Class-Notes#week-2---91021)
 * [Host Discovery](https://github.com/bigbulse/Ethical-Hacking/wiki/host-discovery)
-* [Reflection](https://github.com/bigbulse/Ethical-Hacking/wiki/Class-Notes#reflections-on-host-discovery)
+* [Reflection1](https://github.com/bigbulse/Ethical-Hacking/wiki/Class-Notes#reflections-on-host-discovery)
+* [Reflection2](https://github.com/bigbulse/Ethical-Hacking/wiki/Class-Notes#lab-reflection)
