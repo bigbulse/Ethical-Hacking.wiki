@@ -66,6 +66,13 @@ Cyber-Attack method:
   * -T3 Normal Timing
   * Standard output 
   * Simple port mapping to a list of services
+## Reflections on Host Discovery
+* bash is the most complex way to go but it has the benefit of more flexibility
+
+* fping is clean and easy to use
+
+* nmap provides a lot of information, however, it's usage is more restrictive 
+
 
 
   
