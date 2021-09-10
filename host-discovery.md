@@ -8,9 +8,9 @@ for ip in $(seq 2 50); do
       echo "$ADDRESS" >> sweep.txt
     fi
 done
-```bash
-### fping
 ```
+### fping
+```bash
 fping -a -q -g 10.0.5.1 10.0.5.254 > sweep.txt
 ```
 
