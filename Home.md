@@ -7,5 +7,4 @@
 * [Recon](https://github.com/bigbulse/Ethical-Hacking/wiki/Recon)
 
 # Week 2 - 9/10/21
-
-
+* [Notes](https://github.com/bigbulse/Ethical-Hacking/wiki/Class-Notes#week-2---91021)
