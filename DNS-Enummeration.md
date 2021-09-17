@@ -1,4 +1,4 @@
-### Basic Bash Port Scanning
+### Bash Port Scanning for use with Target Host files
 [portscanner.sh](https://github.com/bigbulse/Ethical-Hacking/blob/main/portscanner.sh)
 ```bash
 #!/bin/bash
@@ -14,7 +14,7 @@ for host in $(cat $hostfile); do
 done
 ```
 
-### Advanced Bash Port Scanning
+### Bash Port Scanning with Inputs
 [portscanner2.sh](https://github.com/bigbulse/Ethical-Hacking/blob/main/portscanner2.sh)
 ```bash
 #!/bin/bash
