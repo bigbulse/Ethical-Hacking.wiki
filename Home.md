@@ -13,4 +13,4 @@
 * [Reflection2](https://github.com/bigbulse/Ethical-Hacking/wiki/Class-Notes#lab-reflection)
 
 # Week 3 - 9/17/21
-* [DNS Enumeration]
+* [DNS Enumeration](https://github.com/bigbulse/Ethical-Hacking/wiki/DNS-Enummeration)
