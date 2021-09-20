@@ -11,3 +11,6 @@
 * [Host Discovery](https://github.com/bigbulse/Ethical-Hacking/wiki/host-discovery)
 * [Reflection1](https://github.com/bigbulse/Ethical-Hacking/wiki/Class-Notes#reflections-on-host-discovery)
 * [Reflection2](https://github.com/bigbulse/Ethical-Hacking/wiki/Class-Notes#lab-reflection)
+
+# Week 3 - 9/17/21
+* [DNS Enumeration]
