@@ -48,3 +48,6 @@ Use hydra or equal password guesser to brute force in using the rsmangler passwo
 
 `sudo hydra -l username -P file.txt 10.0.x.x -t 4 http-get`
 
+## Notes on issues or errors
+* make sure the usernames are spelled correctly before executing the hydra attack 
+* ssh may take some time if others are also trying to connect to the server
