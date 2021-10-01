@@ -21,7 +21,7 @@ Example:
 
 You may want to use regex to sort through the results, for example:
 
-`cat file.txt | grep -E "[(A-Z)]" >> file2.txt
+`cat file.txt | grep -E "([A-Z])" >> file2.txt
 
 ### rsmangler
 This tool is used to mangle password list to make it usable in an attack
