@@ -1,9 +1,9 @@
-## General Password guessing tips
+### General Password guessing tips
 * Look for unique words
 * Proper nouns
 * 9-12 characters
 
-# Password-Guessing step-by-step
+## Password-Guessing step-by-step
 
 ### nmap scan
 First, identify the open ports
@@ -12,7 +12,7 @@ First, identify the open ports
 
 Now we can start working on the password list. You can either do this manually or by using tools like cewl
 
-### Cewl
+## Cewl
 This is used to generate password lists
 
 Example:
@@ -23,7 +23,7 @@ You may want to use regex to sort through the results, for example:
 
 `cat file.txt | grep -E "([A-Z])" >> file2.txt`
 
-### rsmangler
+## rsmangler
 This tool is used to mangle password list to make it usable in an attack
 
 Example:
@@ -43,7 +43,7 @@ syspfieffer
 92Pfiffer
 ```
 
-### Password Guessing 
+## Password Guessing 
 Use hydra or equal password guesser to brute force in using the rsmangler password list
 
 `sudo hydra -l username -P file.txt 10.0.x.x -t 4 http-get`
