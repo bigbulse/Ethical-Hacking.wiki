@@ -16,6 +16,7 @@
 
 ## John the Ripper
 * Example use of John to crack a shadow file
+
 `john 3usershadow.txt`
 
 
