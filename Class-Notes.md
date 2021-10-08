@@ -19,6 +19,7 @@ Black-box and White-Box testing
 Vulnerability assessment:
 * Identifies potential vulnerabilities
 * Identify/fix vulnerabilities
+
 Penetration Test:
 * Identifies potential vulnerabilities and exploits them
 * Proves the vulnerability
