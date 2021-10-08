@@ -15,5 +15,5 @@
 ## Week 3 - 9/17/21
 * [DNS Enumeration](https://github.com/bigbulse/Ethical-Hacking/wiki/DNS-Enummeration)
 
-## Week 6 - 10/8/21
+## Week 5 - 10/8/21
 
