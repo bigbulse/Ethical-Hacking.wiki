@@ -1,4 +1,6 @@
 ## Notes on /etc/shadow
+* You can dump entries on shadow with: `cat /etc/shadow | tail -n #`
+  * The # specifies how many entries you want
 * If the hash starts with `$6$` then the hashing algorithm is SHA-512
 * The Salt will be the first string of characters after `$6$` until the next `$`
 * The salt+hash ends at the `:` at the end of the string
