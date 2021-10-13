@@ -19,4 +19,7 @@
 
 `john 3usershadow.txt`
 
+You can specify a word list with `--wordlist=word_list.lst`
+
+Note: John can take a considerable amount of time before it cracks the password. If it taking more than 30 minutes then consider making a password list. If time is not a concern, then have it. Sometimes it just takes a long time.
 
