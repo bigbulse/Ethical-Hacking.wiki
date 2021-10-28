@@ -12,9 +12,11 @@ For webshells that have a gui like the this one by [White Winter Wolf](https://g
 For more basic webshells like simple-backdoor.php you have two options:
 
 **Browser**
+
 `url/simple-backdoor.php?cmd=command_goes_here`
 
 **Curl**
+
 `curl url/simple-backdoor.php?cmd=command_goes_here`
 
 For Curl, sometimes you need to use an encoder to get it to work right
