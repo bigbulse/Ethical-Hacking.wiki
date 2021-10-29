@@ -1,7 +1,9 @@
-## Prep work
+## Netcat
 * Start a port 4449 netcat session on a kali box
   * `nc -nlv -p 449`
 * Take note of the IP address, this is what we will be using to exploit target systems with Reverse shells
+
+![example](https://github.com/bigbulse/Ethical-Hacking/blob/main/eggs.png)
 
 ## Leveraging Windows
 * Assuming Windows Defender is turned off, you can use this shell to gain access via the netcat session.
