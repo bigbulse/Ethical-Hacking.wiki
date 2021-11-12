@@ -38,3 +38,6 @@ Example uses:
   * `./effective_user` this prints current user
   * `sudo ./effective_user` this prints root
   * `ls -l effective_user` prints the perms
+
+### Search for suid programs across kali system
+* `find / -perm -u=s -type f 2>/dev/null`
