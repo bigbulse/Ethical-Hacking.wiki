@@ -1,4 +1,5 @@
-### Effective Username
+### Effective User
+File link [here](https://github.com/bigbulse/Ethical-Hacking/blob/main/effective_user.c)
 ```c
 #include <stdlib.h>
 #include <pwd.h>
