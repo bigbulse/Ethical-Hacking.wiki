@@ -1,5 +1,5 @@
 ### Effective Username
-```
+```c
 #include <stdlib.h>
 #include <pwd.h>
 #include <stdio.h>
