@@ -33,3 +33,8 @@ int main(int argc, char *argv[])
   }
 }
 ```
+Example uses:
+* `gcc effective_user.c -o effective_user`
+  * `./effective_user` this prints current user
+  * `sudo ./effective_user` this prints root
+  * `ls -l effective_user` prints the perms
