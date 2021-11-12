@@ -41,3 +41,6 @@ Example uses:
 
 ### Search for suid programs across kali system
 * `find / -perm -u=s -type f 2>/dev/null`
+
+### Search for world writable file
+* `find / -em -o=w -type f 2>/dev/null`
